@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Att-Göra-Lista</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+<main class="app-container">
+    <div class="todo-card">
+        <header>
+            <h1>Min Att-Göra-Lista</h1>
+            <p id="counter-info">Totalt: 0 | Klara: 0</p>
+        </header>
+
+        <form id="todo-form">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Vad behöver göras?">
+                <button type="submit" id="add-btn">Lägg till</button>
+            </div>
+            <p id="error-message" class="error-text"></p>
+        </form>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- Dynamiska element skapas med JS och hamnar här -->
+        </ul>
+    </div>
+</main>
+</body>
+</html>
